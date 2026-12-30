@@ -252,21 +252,6 @@ It demonstrates the integration of Flask, Docker, GitHub Actions, Terraform, and
 🚀 Future Improvements
 Integrate Kubernetes for container orchestration.
 Configure Prometheus and Grafana dashboards.
-Add comprehensive unit and integration tests.
 Implement deployment notifications.
 Add automated rollback strategies.
-Integrate cloud deployment using AWS.
 Automate Kubernetes deployments using GitHub Actions.
-Implement Docker image versioning and registry integration.
-👨‍💻 Author
-
-Varun
-
-GitHub: @varun1234vi-hub
-Repository: Flask CI/CD Pipeline
-
-<p align="center">
-⭐ If you find this project useful, consider giving it a star!
-<br/><br/>
-<b>Built with ❤️ while learning DevOps and CI/CD automation.</b>
-</p>
